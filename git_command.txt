@@ -27,5 +27,5 @@ git branch -b function\one
 git branch function\one
 
 CI/CD Pipeline with Vercel
-key-gen -t ED25519 -C "email"
-key-gen -t rsa -b 4096
+ssh-keygen -t ed25519 -C "email"
+ssh-keygen -t rsa -b 4096
