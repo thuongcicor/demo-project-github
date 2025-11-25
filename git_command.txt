@@ -1,0 +1,31 @@
+git --version
+git config --list
+git config --global --list
+git config --global user.name "..."
+git config --global user.email "..."
+git config --global unset user.name "..."
+git config --global unset user.email "..."
+git config --global init.defaultBranch 
+git config --global init.defaultBranch main
+
+git init 
+git status
+git add .
+git commit -m "...."
+git commit -am "...."
+git log      (q to Quit)
+
+git remote add origin https.....git
+git remote set-url origin https.....git
+git push -u origin main
+git pull
+git clone https.....git
+git clone https.....git .
+
+git branch -M main
+git branch -b function\one
+git branch function\one
+
+CI/CD Pipeline with Vercel
+key-gen -t ED25519 -C "email"
+key-gen -t rsa -b 4096
