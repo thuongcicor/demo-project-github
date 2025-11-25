@@ -19,12 +19,22 @@ git remote add origin https.....git
 git remote set-url origin https.....git
 git push -u origin main
 git pull
+git pull origin main
 git clone https.....git
 git clone https.....git .
 
 git branch -M main
-git branch -b function\one
-git branch function\one
+git branch function/one
+git branch -d function/one
+
+git merge function/one
+
+git checkout -b function/one
+
+git clone : Get a copy of the pull repo on to your machine
+git pull : Get the lastest changes from a repo
+git fetch : Get latest changes without merging
+git forking : Copy a repository into your own account
 
 CI/CD Pipeline with Vercel
 ssh-keygen -t ed25519 -C "email"
