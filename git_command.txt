@@ -3,8 +3,8 @@ git config --list
 git config --global --list
 git config --global user.name "..."
 git config --global user.email "..."
-git config --global unset user.name "..."
-git config --global unset user.email "..."
+git config --global --unset user.name "..."
+git config --global --unset user.email "..."
 git config --global init.defaultBranch 
 git config --global init.defaultBranch main
 
@@ -28,11 +28,13 @@ git branch function/one
 git branch -d function/one
 
 git merge function/one
+git conflict
 
 git checkout -b function/one
 
 git clone : Get a copy of the pull repo on to your machine
-git pull : Get the lastest changes from a repo
+git pull : Get the latest changes from a repo
+git pull = git fetch + git merge
 git fetch : Get latest changes without merging
 git forking : Copy a repository into your own account
 
